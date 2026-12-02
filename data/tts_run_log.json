@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-02 10:11:08",
+    "source": "猫笔刀",
+    "title": "贿买民心，所图甚大",
+    "audio": "20261202_猫笔刀_贿买民心，所图甚大.mp3",
+    "status": "ok",
+    "mode": "本地",
+    "reason": ""
+  },
+  {
     "timestamp": "2026-12-01 10:27:16",
     "source": "猫笔刀",
     "title": "贿买民心，所图甚大",
@@ -4435,14 +4444,5 @@
     "status": "ok",
     "mode": "本地",
     "reason": ""
-  },
-  {
-    "timestamp": "2026-06-11 09:12:17",
-    "source": "棋行者",
-    "title": "",
-    "audio": "",
-    "status": "fail",
-    "mode": "本地",
-    "reason": "获取文章失败"
   }
 ]
