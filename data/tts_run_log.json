@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-04 10:08:00",
+    "source": "猫笔刀",
+    "title": "每天都有鬼故事",
+    "audio": "20261204_猫笔刀_每天都有鬼故事.mp3",
+    "status": "ok",
+    "mode": "本地",
+    "reason": ""
+  },
+  {
     "timestamp": "2026-12-03 10:12:57",
     "source": "猫笔刀",
     "title": "投了个好胎",
@@ -4435,14 +4444,5 @@
     "status": "fail",
     "mode": "本地",
     "reason": "获取文章失败"
-  },
-  {
-    "timestamp": "2026-06-11 09:12:17",
-    "source": "格兰投研",
-    "title": "跌麻了!A股还要跌多久?",
-    "audio": "",
-    "status": "fail",
-    "mode": "本地",
-    "reason": ""
   }
 ]
