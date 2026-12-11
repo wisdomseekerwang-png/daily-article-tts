@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-11 10:05:19",
+    "source": "猫笔刀",
+    "title": "羊毛虽小，也值得薅",
+    "audio": "20261211_猫笔刀_羊毛虽小，也值得薅.mp3",
+    "status": "ok",
+    "mode": "本地",
+    "reason": ""
+  },
+  {
     "timestamp": "2026-12-10 10:09:40",
     "source": "猫笔刀",
     "title": "羊毛虽小，也值得薅",
@@ -4434,14 +4443,5 @@
     "status": "ok",
     "mode": "本地",
     "reason": ""
-  },
-  {
-    "timestamp": "2026-06-11 09:16:54",
-    "source": "棋行者",
-    "title": "",
-    "audio": "",
-    "status": "fail",
-    "mode": "本地",
-    "reason": "获取文章失败"
   }
 ]
